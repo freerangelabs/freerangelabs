@@ -27,11 +27,14 @@
 ### 📦 Starter templates
 
 Things I reach for when starting a new service:
-[ArgoCD apps](https://github.com/freerangelabs/argo-apps-template) ·
-[Helm](https://github.com/freerangelabs/kubernetes-helm-template) ·
-[Terraform Cloud](https://github.com/freerangelabs/terraform-cloud-template) ·
-[AWS Serverless](https://github.com/freerangelabs/aws-serverless-template) ·
-[Monitoring stack](https://github.com/freerangelabs/aws-monitoring-template) ·
-[MLflow](https://github.com/freerangelabs/mlflow-deployment) ·
-[AI model](https://github.com/freerangelabs/ai-model-template) ·
-[PyPI package](https://github.com/freerangelabs/pypi-template)
+
+| Template | What it is |
+|---|---|
+| [argo-apps-template](https://github.com/freerangelabs/argo-apps-template) | Deployment template for ArgoCD, including common Helm charts |
+| [kubernetes-helm-template](https://github.com/freerangelabs/kubernetes-helm-template) | Helm templates |
+| [terraform-cloud-template](https://github.com/freerangelabs/terraform-cloud-template) | Deployment template for Terraform |
+| [aws-serverless-template](https://github.com/freerangelabs/aws-serverless-template) | Sample Lambda application using the Serverless Framework |
+| [aws-monitoring-template](https://github.com/freerangelabs/aws-monitoring-template) | Monitoring stack with Prometheus and Grafana |
+| [mlflow-deployment](https://github.com/freerangelabs/mlflow-deployment) | MLflow deployment assets |
+| [ai-model-template](https://github.com/freerangelabs/ai-model-template) | Deployment template for an AI model |
+| [pypi-template](https://github.com/freerangelabs/pypi-template) | Sample structure for a PyPI package |
