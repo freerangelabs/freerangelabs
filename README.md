@@ -5,8 +5,9 @@
 </p>
 
 <p align="center">
+  <a href="https://freerangelabs.github.io"><img src="https://img.shields.io/badge/Website-freerangelabs.github.io-14202e?style=flat-square" alt="Website"></a>
   <a href="https://freerangelabs.github.io/quarry-studio-releases/"><img src="https://img.shields.io/badge/Quarry_Studio-download-2f81f7?style=flat-square" alt="Quarry Studio"></a>
-  <a href="https://banchan-social.vercel.app"><img src="https://img.shields.io/badge/Banchan-visit-e5534b?style=flat-square" alt="Banchan"></a>
+  <a href="https://banchan-social.vercel.app"><img src="https://img.shields.io/badge/Banchan_Social-visit-e5534b?style=flat-square" alt="Banchan Social"></a>
 </p>
 
 ---
@@ -16,7 +17,7 @@
 | | Project | What it is |
 |---|---|---|
 | 🪨 | **[Quarry Studio](https://freerangelabs.github.io/quarry-studio-releases/)** | A free SQL client for the Mac. Postgres, MySQL, MariaDB, SQL Server and SQLite. Built with Tauri 2, Rust and React. |
-| 🥢 | **[Banchan](https://banchan-social.vercel.app)** | Free groups and events in Toronto. A no-fees Meetup alternative: find something to do this week, RSVP and show up. |
+| 🤝 | **[Banchan Social](https://banchan-social.vercel.app)** | Free groups and events in Toronto. A no-fees Meetup alternative: find something to do this week, RSVP and show up. |
 
 ### 🧰 Toolbox
 
