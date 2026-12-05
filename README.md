@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://freerangelabs.github.io"><img src="https://img.shields.io/badge/Website-freerangelabs.github.io-14202e?style=flat-square" alt="Website"></a>
   <a href="https://freerangelabs.github.io/quarry-studio-releases/"><img src="https://img.shields.io/badge/Quarry_Studio-download-2f81f7?style=flat-square" alt="Quarry Studio"></a>
+  <a href="https://freerangelabs.github.io/pdfield-releases/"><img src="https://img.shields.io/badge/PDField-download-5b8a4a?style=flat-square" alt="PDField"></a>
   <a href="https://banchan-social.vercel.app"><img src="https://img.shields.io/badge/Banchan_Social-visit-e5534b?style=flat-square" alt="Banchan Social"></a>
 </p>
 
@@ -14,10 +15,11 @@
 
 ### 🌱 What I'm building
 
-| | Project | What it is |
-|---|---|---|
-| 🪨 | **[Quarry Studio](https://freerangelabs.github.io/quarry-studio-releases/)** | A free SQL client for the Mac. Postgres, MySQL, MariaDB, SQL Server and SQLite. Built with Tauri 2, Rust and React. |
-| 🤝 | **[Banchan Social](https://banchan-social.vercel.app)** | Free groups and events in Toronto. A no-fees Meetup alternative: find something to do this week, RSVP and show up. |
+| | Project | What it is | |
+|---|---|---|---|
+| <img src="assets/quarry-studio.png" width="32" alt=""> | **[Quarry Studio](https://freerangelabs.github.io/quarry-studio-releases/)** | A free SQL client for the Mac. PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, ClickHouse, Redis, MongoDB and Cassandra. Built with Tauri 2, Rust and React. | [Why I built it](https://freerangelabs.github.io/quarry-studio/) |
+| <img src="assets/pdfield.png" width="32" alt=""> | **[PDField](https://freerangelabs.github.io/pdfield-releases/)** | A free, open-source PDF editor for the Mac. Fill and sign forms, mark up, reorder pages, redact for good. Works offline, with no account and no uploads. | [Why I built it](https://freerangelabs.github.io/pdfield/) |
+| 🤝 | **[Banchan Social](https://banchan-social.vercel.app)** | Free groups and events in Toronto. A no-fees Meetup alternative: find something to do this week, RSVP and show up. | [Why I built it](https://freerangelabs.github.io/banchan-social/) |
 
 ### 🧰 Toolbox
 
