@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Henry 🐔</h1>
 
 <p align="center">
-  Data &amp; platform engineer in Toronto. I build small, free tools for the community.
+  Platform engineer in Canada 🇨🇦. I build small, free tools for the community.
 </p>
 
 <p align="center">
