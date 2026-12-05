@@ -19,7 +19,7 @@
 |---|---|---|---|
 | <img src="assets/quarry-studio.png" width="32" alt=""> | **[Quarry Studio](https://freerangelabs.github.io/quarry-studio-releases/)** | A free SQL client for the Mac. PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, ClickHouse, Redis, MongoDB and Cassandra. Built with Tauri 2, Rust and React. | [Why I built it](https://freerangelabs.github.io/quarry-studio/) |
 | <img src="assets/pdfield.png" width="32" alt=""> | **[PDField](https://freerangelabs.github.io/pdfield-releases/)** | A free, open-source PDF editor for the Mac. Fill and sign forms, mark up, reorder pages, redact for good. Works offline, with no account and no uploads. | [Why I built it](https://freerangelabs.github.io/pdfield/) |
-| <img src="assets/wingman.png" width="32" alt=""> | **Wingman** (coming soon) | A free Chrome extension that helps you write anywhere on the web. Suggested replies, autocomplete and rewrites, using an AI account you already have: ChatGPT, OpenRouter, Anthropic or OpenAI. Text goes straight to your provider; there is no Wingman server. | |
+| <img src="assets/wingman.png" width="32" alt=""> | **Wingman** (coming soon) | A free Chrome extension that helps you write anywhere on the web. Suggested replies, autocomplete and rewrites, using an AI account you already have: ChatGPT, OpenRouter, Anthropic or OpenAI. Text goes straight to your provider; there is no Wingman server. || [Why I built it](https://freerangelabs.github.io/wingman/) |
 | 🤝 | **[Banchan Social](https://banchan-social.vercel.app)** | Free groups and events in Toronto. A no-fees Meetup alternative: find something to do this week, RSVP and show up. | [Why I built it](https://freerangelabs.github.io/banchan-social/) |
 
 ### 🧰 Toolbox
